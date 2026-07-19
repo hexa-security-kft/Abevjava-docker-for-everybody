@@ -60,7 +60,7 @@ A telepített app + a kitöltött nyomtatványaid a `./data` mappában maradnak,
 ## Köszönet / jogi
 
 Ez a projekt csak egy futtatókörnyezetet csomagol a szoftver köré, NAV-szoftvert nem
-terjeszt.Köszönjük, ha hasznájátok!
+terjeszt. Köszönjük, ha hasznájátok!
 
 Üdv:
 Hexa Security Kft.
