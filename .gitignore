@@ -1,0 +1,14 @@
+# The whole data volume is machine-local: wine prefix, the NAV installer,
+# the installed app and your (personal!) tax forms. Never commit it.
+data/
+!data/.gitkeep
+
+# The baked-in ÁNYK program (NAV software). The app/ FOLDER is tracked (so the
+# Dockerfile's COPY works on a fresh clone), but its contents are NOT committed
+# -> we never redistribute NAV software publicly. On your own machine app/ holds
+# the real program and gets baked into the image; on a clean clone it's empty
+# and you install once with install-anyk.sh.
+app/*
+!app/.gitkeep
+
+.DS_Store

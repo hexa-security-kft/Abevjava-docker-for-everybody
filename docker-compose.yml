@@ -1,0 +1,15 @@
+services:
+  anyk:
+    build: .
+    image: abevjava-docker
+    container_name: abevjava
+    ports:
+      # Exposed on the LAN (all interfaces), HTTPS.
+      - "6080:8080"                # noVNC  -> https://<host>:6080/anyk_java.html
+      - "6081:8081"                # feltöltő -> https://<host>:6081/
+    volumes:
+      - ./data:/data               # app + your forms + TLS cert + VNC password
+    shm_size: "256m"               # a little shared memory for the Swing GUI
+    security_opt:
+      - no-new-privileges:true     # container can't gain privileges
+    restart: unless-stopped
