@@ -21,7 +21,7 @@ megnyitáskor fogadd el egyszer a figyelmeztetést):
 | `https://localhost:6081/` | **Feltöltő** — ide dobod a NAV telepítőt |
 | `https://localhost:6080/anyk_java.html` | **Maga az ÁNYK** (noVNC) |
 
-## Az ÁNYK telepítése (egyszer)
+## Az ÁNYK telepítése (egyszeri)
 
 A NAV szoftverét **nem tartalmazza** ez a repó (nem rakhatok fel NAV által kiadott szoftvereket),
 ezért következő képpen kell hozzáadni:
