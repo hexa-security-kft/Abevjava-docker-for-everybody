@@ -10,7 +10,7 @@ Működik minden olyan rendszeren, ami képes dockert futtatni.
 ```bash
 git clone https://github.com/hexa-security-kft/Abevjava-docker-for-everybody.git abevjava-docker
 cd abevjava-docker
-docker compose up -d --build          # első build pár perc, utána azonnali
+docker compose up -d --build          # első build pár perc
 ```
 
 Két böngésző-cím van (mindkettő **HTTPS**, self-signed cert — az első
@@ -28,9 +28,16 @@ ezért következő képpen kell hozzáadni:
 
 1. Töltsd le a NAV telepítőt a [nav.gov.hu](https://www.nav.gov.hu) oldaláról
    (Nyomtatványkitöltő programok).
-2. A **feltöltő oldalon** (`:6081`) válaszd ki a fájlt → **Feltöltés**.
-   - `.exe`-t adsz? A konténer kicsomagolja és kiszedi belőle az appot.
-   - `.jar`-t adsz? Közvetlenül elindul.
+
+2. A **feltöltő oldalon** (`(https://localhost:6081/)`) válaszd ki a fájlt → **Feltöltés**.
+   - `.exe` kiterjesztés - A konténer kicsomagolja és kiszedi belőle az appot.
+   - `.jar` kiterjesztés - Közvetlenül elindul.
+<center><img width="883" height="315" alt="image" src="https://github.com/user-attachments/assets/043bf20f-16bd-49e2-a7a2-e6b01b03a999" />
+</center>
+
+3. Ezek után egyszerűen rákattintasz a feltöltés alatti link-re(https://localhost:6080/anyk_java.html) és máris hozzáférsz a szoftverhez.
+<center><img width="1280" height="749" alt="image" src="https://github.com/user-attachments/assets/5ba3b9d5-2945-479a-9c22-c7b77efa0f12" />
+</center>
 
 A telepített app + a kitöltött nyomtatványaid a `./data` mappában maradnak, így
 **csak egyszer kell** ezt végigcsinálni.
